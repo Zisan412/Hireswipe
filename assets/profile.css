@@ -1,0 +1,254 @@
+.profile-container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.profile-header {
+    margin-bottom: 25px;
+}
+
+.profile-header a,
+.profile-container > a {
+    color: #315cff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.profile-container h1 {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.profile-card,
+.notification-card,
+.plan-card,
+.profile-menu,
+.edit-form {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+    border: 1px solid #e8eaf0;
+    box-shadow: 0 4px 18px rgba(0,0,0,.04);
+}
+
+.profile-card {
+    text-align: center;
+}
+
+.profile-picture {
+    width: 115px;
+    height: 115px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #edf0ff;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-placeholder {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #315cff;
+}
+
+.profile-card h2 {
+    margin: 15px 0 5px;
+}
+
+.profile-card p {
+    color: #777;
+}
+
+.profile-card form {
+    margin-top: 20px;
+}
+
+.profile-card input[type=file] {
+    display: block;
+    margin: 12px auto;
+    max-width: 100%;
+}
+
+.profile-menu {
+    padding: 8px 20px;
+}
+
+.profile-menu-item {
+    display: block;
+    width: 100%;
+    padding: 17px 10px;
+    border: 0;
+    border-bottom: 1px solid #eee;
+    background: transparent;
+    color: #252a35;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.profile-menu-item:last-child {
+    border-bottom: 0;
+}
+
+.profile-menu-item:hover {
+    color: #315cff;
+    background: #f7f8ff;
+}
+
+.profile-menu form {
+    margin: 0;
+}
+
+.profile-menu .logout {
+    color: #d52d40;
+}
+
+.profile-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 9px;
+    background: #315cff;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-btn:hover {
+    background: #2448d9;
+}
+
+.notification-card h2,
+.plan-card h2 {
+    margin-top: 0;
+}
+
+.notification-card > p {
+    color: #777;
+}
+
+.notification-setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.notification-setting input {
+    width: 20px;
+    height: 20px;
+    accent-color: #315cff;
+    cursor: pointer;
+}
+
+.notification-card .profile-btn {
+    margin-top: 20px;
+}
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edit-form label {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.edit-form input,
+.edit-form select,
+.edit-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.edit-form textarea {
+    resize: vertical;
+}
+
+.edit-row {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-row select {
+    width: 35%;
+}
+
+.edit-row input {
+    flex: 1;
+}
+
+.industry-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 !important;
+    font-weight: 400 !important;
+}
+
+.industry-option input {
+    width: auto;
+}
+
+.success-message {
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    background: #e5f8ed;
+    color: #167544;
+}
+
+.error-message,
+.err {
+    padding: 10px;
+    color: #bd2638;
+    font-size: 14px;
+}
+
+@media(max-width:600px) {
+    .profile-container {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    .profile-card,
+    .notification-card,
+    .plan-card,
+    .profile-menu,
+    .edit-form {
+        padding: 18px;
+    }
+
+    .edit-row {
+        flex-direction: column;
+    }
+
+    .edit-row select {
+        width: 100%;
+    }
+}
