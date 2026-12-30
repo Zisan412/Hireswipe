@@ -94,6 +94,7 @@ echo flash_html();
             </div>
           </div>
           <div class="jacts">
+            <a class="mini" href="cv_download.php?uid=<?= (int)$r['uid'] ?>">CV</a>
             <?php if ($done): ?>
               <span class="st accepted">Invited</span>
             <?php else: ?>

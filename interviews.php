@@ -15,67 +15,32 @@ if (!in_array($user['role'], ['employee', 'employer'], true)) {
 }
 
 $role = $user['role'];
-
-$rows = interviews_for_user(
-    (int)$user['id'],
-    $role
-);
+$rows = interviews_for_user((int)$user['id'], $role);
 
 app_page_start('Interview', 'interview', $role);
-
 echo flash_html();
 ?>
-
 <section class="jcard">
-
     <h1>Interview</h1>
-
     <h2 class="interview-heading">Schedule</h2>
 
     <?php if (empty($rows)): ?>
-
         <div class="empty">
             <b>No data found</b>
+            <p>Interviews appear here automatically when both sides show interest or an invitation is accepted.</p>
         </div>
-
     <?php else: ?>
-
         <?php foreach ($rows as $r): ?>
-
             <article class="jrow interview-row">
-
                 <div class="who2">
-
-                    <?= avatar(
-                        $r['other_name'],
-                        $r['other_photo'],
-                        (string)$r['id']
-                    ) ?>
-
+                    <?= avatar($r['other_name'], $r['other_photo'], (string)$r['id']) ?>
                     <div class="jinfo">
-
-                        <b>
-                            <?= e($r['other_name']) ?>
-                        </b>
-
-                        <small>
-                            <?= e($r['job']) ?>
-                        </small>
-
-                        <small>
-                            Created
-                            <?= e(date(
-                                'j M Y',
-                                strtotime($r['when'])
-                            )) ?>
-                        </small>
-
+                        <b><?= e($r['other_name']) ?></b>
+                        <small><?= e($r['job']) ?></small>
+                        <small>Created <?= e(date('j M Y', strtotime($r['when']))) ?></small>
                     </div>
-
                 </div>
-
                 <div class="jacts">
-
                     <a
                         class="mini primary"
                         href="<?= e($r['meeting_url']) ?>"
@@ -84,16 +49,9 @@ echo flash_html();
                     >
                         Join / Open
                     </a>
-
                 </div>
-
             </article>
-
         <?php endforeach; ?>
-
     <?php endif; ?>
-
 </section>
-
 <?php app_page_end(); ?>
-```

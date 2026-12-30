@@ -41,9 +41,9 @@ if (!in_array($tab, ['invited', 'applied', 'more'], true)) $tab = 'invited';
 $page = max(1, (int)($_GET['page'] ?? 1));
 $q    = trim((string)($_GET['q'] ?? ''));
 
-/* jobs rejected on Home are never offered again (swipes live in the session for now; card id = "pj" + job id) */
+/* jobs rejected on Home are never offered again (persisted per user/role; card id = "pj" + job id) */
 $rejected = [];
-foreach ($_SESSION['swipes'][$uid] ?? [] as $cardId => $dir)
+foreach (swipe_get_all($uid, 'employee') as $cardId => $dir)
     if ($dir === 'reject' && preg_match('/^pj(\d+)$/', (string)$cardId, $m)) $rejected[] = (int)$m[1];
 
 $invited = invitations_for($uid);

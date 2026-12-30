@@ -78,7 +78,8 @@ $title = $editing ? 'Edit Job Details' : 'Post a job';
       <a class="nl" href="home.php"><?= $ic('<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>') ?>Home</a>
       <a class="nl" href="search.php"><?= $ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>') ?>Search</a>
       <a class="nl on" href="jobs.php" aria-current="page"><?= $ic('<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/>') ?>Post Job</a>
-      <a class="nl" href="home.php#profile"><?= $ic('<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>') ?>Profile</a>
+      <a class="nl" href="interviews.php"><?= $ic('<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/>') ?>Interview</a>
+      <a class="nl" href="profile.php"><?= $ic('<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>') ?>Profile</a>
     </nav>
   </header>
 
